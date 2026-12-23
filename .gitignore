@@ -1,0 +1,106 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Prisma
+.prisma/
+generated/client/
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Prisma
+.prisma/
+generated/client/
+
+# TypeScript
+*.tsbuildinfo
+.tspublish
+
+# Swagger output
+swagger.json
+
+# Uploads
+uploads/
+
+# Docker
+.dockerignore
+
+# Big datasets
+*.csv
+*.json
+*.db
+*.sqlite
+
+# Backup files
+*.bak
+*.backup
+
+# Runtime stuff
+*.pid
+*.seed
+
+# TypeScript
+*.tsbuildinfo
+.tspublish
+
+# Swagger output
+swagger.json
+
+# Uploads
+uploads/
+
+# Docker
+.dockerignore
+
+# Big datasets
+*.csv
+*.json
+*.db
+*.sqlite
+
+# Backup files
+*.bak
+*.backup
+
+# Runtime stuff
+*.pid
+*.seed
+.vercel
+privateKey.json
+*.json
+.env
